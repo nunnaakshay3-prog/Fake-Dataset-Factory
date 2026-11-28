@@ -576,7 +576,7 @@ MODEL_CONFIGS = {
 loaded_models = {}
 WEIGHTS_REPO_ID = os.getenv(
     "WEIGHTS_REPO_ID",
-    "lakshyalol/fake-dataset-factory-weights",
+    "nunnaakshay3-prog/fake-dataset-factory-weights",
 )
 
 
@@ -1191,7 +1191,7 @@ def create_app():
                 <div class="disclaimer"><strong>Responsible use:</strong> outputs may contain artifacts, memorized patterns, or medically implausible structures. Do not use them for diagnosis, treatment, or unsupervised clinical decision-making.</div>
                 """)
 
-        gr.HTML('<footer class="app-footer"><span>Fake Dataset Factory · CSET419 Generative AI Project</span><span>Research demo · Synthetic outputs are not medical diagnoses</span></footer>')
+        gr.HTML('<footer class="app-footer"><span>Fake Dataset Factory · CSET419 Generative AI Project · Akshay Nunna</span><span>Research demo · Synthetic outputs are not medical diagnoses</span></footer>')
 
         def on_generate(model_id, target_class, count, preset, evaluate):
             if not model_id:

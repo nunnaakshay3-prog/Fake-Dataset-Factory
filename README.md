@@ -2,12 +2,9 @@
 
 ### Synthetic Medical Chest X-Ray Generation — CSET419 GenAI Project
 
-[![Kaggle](https://img.shields.io/badge/Kaggle-lakshyarathi-blue?logo=kaggle)](https://www.kaggle.com/lakshyarathi)
-[![Dataset](https://img.shields.io/badge/Dataset-lungpp-success?logo=kaggle)](https://www.kaggle.com/datasets/lakshyarathi/lungpp)
+[![GitHub](https://img.shields.io/badge/GitHub-nunnaakshay3--prog-black?logo=github)](https://github.com/nunnaakshay3-prog)
 [![Python](https://img.shields.io/badge/Python-3.10-blue?logo=python)](https://www.python.org/)
 [![Gradio](https://img.shields.io/badge/Gradio-5.50-orange?logo=gradio)](https://gradio.app/)
-
-**Live app:** [https://lakshyalol-fake-dataset-factory.hf.space](https://lakshyalol-fake-dataset-factory.hf.space)
 
 > Generate labeled synthetic chest X-rays using 6 generative architectures spanning 2014–2022.
 > Evaluate each model individually. Export a usable dataset. Compare them honestly.
@@ -116,7 +113,7 @@ model = xrv.models.DenseNet(weights="densenet121-res224-all")
 
 **Source:** [paultimothymooney/chest-xray-pneumonia](https://www.kaggle.com/datasets/paultimothymooney/chest-xray-pneumonia) (Kaggle, free)
 
-**Preprocessed:** [lakshyarathi/lungpp](https://www.kaggle.com/datasets/lakshyarathi/lungpp) (64×64 grayscale, ready to use)
+**Preprocessed:** Dataset preprocessed to 64×64 grayscale (ready to use)
 
 ```
 chest_xray/
@@ -188,7 +185,7 @@ fake-dataset-factory/
 
 ```bash
 # Clone the repository
-git clone https://github.com/Laksh-ya/Fake-Dataset-Factory.git
+git clone https://github.com/nunnaakshay3-prog/Fake-Dataset-Factory.git
 cd Fake-Dataset-Factory
 
 # Install dependencies
@@ -248,7 +245,7 @@ The app provides three tabs:
 
 ### Model Weights
 
-Trained checkpoints are stored on HuggingFace Hub at [`lakshyalol/fake-dataset-factory-weights`](https://huggingface.co/lakshyalol/fake-dataset-factory-weights).
+Trained checkpoints are stored on HuggingFace Hub at [`nunnaakshay3-prog/fake-dataset-factory-weights`](https://huggingface.co/nunnaakshay3-prog/fake-dataset-factory-weights).
 
 | Model | Checkpoint | Epochs |
 |---|---|---|

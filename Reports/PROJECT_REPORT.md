@@ -5,7 +5,7 @@
 
 **Course:** CSET419 — Introduction to Generative AI
 **Institution:** Bennett University
-**Author:** Lakshya Rathi
+**Author:** Akshay Nunna
 **Date:** March 2026
 
 ---
@@ -331,4 +331,4 @@ Generated samples from each model are saved in `notebooks/outputs/<model>/images
 
 ---
 
-*Submitted as part of CSET419 coursework, Bennett University, March 2026*
+*Submitted as part of CSET419 coursework, Bennett University, March 2026 — Akshay Nunna*
