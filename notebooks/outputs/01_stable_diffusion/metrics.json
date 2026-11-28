@@ -1,0 +1,10 @@
+{
+  "model": "stable_diffusion_img2img",
+  "n_generated": 100,
+  "fid_domain_adapted": 94.70784364392257,
+  "tstr_accuracy": 100.0,
+  "mean_pneumonia_score": 0.8225458264350891,
+  "strength": 0.7,
+  "seed": 42,
+  "note": "FID comparison exploratory \u2014 different input distribution"
+}

@@ -1,0 +1,64 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Virtual environments
+venv/
+env/
+.venv/
+.env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Project-specific exclusions
+CLAUDE.md
+
+# Kaggle raw outputs (not needed for deployment)
+/kaggle raw outputs/
+
+# Model checkpoints are stored on HuggingFace Hub, not in Git
+notebooks/outputs/*/checkpoints/
+
+# Large binary files that shouldn't be in Git
+*.zip
+
+# Jupyter
+.ipynb_checkpoints/
+
+# Distribution / packaging
+dist/
+build/
+*.egg-info/
+*.egg
+
+# Environment variables / secrets
+.env
+.streamlit/secrets.toml
+
+# Temp files
+*.tmp
+*.bak
+*.log
+
+# Byte-compiled / optimized
+*.pyc
+*.pyo
+
+chest_xray/
+data/normal/
+data/pneumonia/
+notebooks/outputs/*/checkpoints/
+*.pt
+*.bin
